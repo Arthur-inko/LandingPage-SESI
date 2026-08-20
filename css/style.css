@@ -1,0 +1,221 @@
+:root {
+    --primary-color: #da251c;
+    --secondary-color: #9a1915;
+    --background-color: #f5f5f5;
+    --text-color: #a5a5a5
+;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    background-color: var(--background-color);
+    margin: 0%;
+    padding: 0%;
+}
+nav {
+    background-color: var(--primary-color);
+    color: white;
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 10px 30px 10px 20px;
+    gap: 8%;
+    z-index: 1000;
+}
+nav .space {
+    flex: 1 1 auto;
+}
+nav h1, h2, h3 {
+    margin: 0;
+    /* text-decoration: underline; */
+}
+nav a {
+    text-decoration: none;
+    color: white;
+}
+section.banner {
+    display: flex;
+    align-items: center;
+    position: relative;
+    height:initial;
+    z-index: 10;
+}
+section.banner img {
+    position: relative;
+    width: 100%;
+    height: auto;
+    filter: brightness(60%);
+}
+section.banner .cta-login {
+    background-color: var(--primary-color);
+    color: white;
+    position: absolute;
+    padding: 3%;
+    border-radius: 20px;
+    left: 6%;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.8);
+}   
+section.banner .cta-buttons {
+    background-color: var(--secondary-color);
+    color: white;
+    font-weight: bold;
+    font-size: 1.2em;
+    padding: 20px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 999px;
+}
+section.banner .welcome-text {
+    width: 30%;
+    position: absolute;
+    color: white;
+    font-size: 2em;
+    font-weight: bold;
+    right: 15%;
+}
+section.materiais {
+    padding: 50px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+section.materiais h2 {
+    justify-content: center;;
+    margin-bottom: 5px;
+}
+section.materiais p {
+    margin-top: 0;
+    color: var(--text-color);
+}
+section.materiais .materias{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+section.materiais .materia-item {
+    background-color: #ebebeb;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.25);
+    padding: 25px;
+    margin: 10px;
+    flex: 1;
+}
+section.materiais .materia-item img {
+    width: 100%;
+}
+section.engajando{
+    background: var(--primary-color);
+    color: white;
+    padding: 50px;
+    display: flex;
+    gap: 5%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+section.engajando .title {
+    width: 40%;
+}
+section.engajando .group1 {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+section.engajando .group2 {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+section.engajando .cronograma {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+section.engajando .cronograma h2 {
+    background-color: white;
+    margin: 0;
+    color: var(--text-color);
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.25);
+    padding: 15px;
+    border-radius: 999px;
+    width: 40%;
+    text-align: center;
+}
+section.engajando .cronograma-list {
+    display: flex;
+    gap: 24px;
+    margin: 0;
+    padding: 24px;
+}
+section.engajando .cronograma-list li {
+    background-color: var(--secondary-color);
+    list-style: none;
+    display: inline-block;
+    width: 200px;
+    padding: 16px;
+    border: 1px solid var(--secondary-color);
+    border-radius: 12px;
+    font-family: "Inter" , sans-serif;
+}
+.registro {
+    margin: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 1px;
+    background-color: var(--primary-color);
+    border-radius: 50px;
+    color: white;
+}
+.registro-form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 18px;
+    width: 500px;
+    align-items: center;
+}
+.registro-form label {
+    display: block;
+    font-weight: 600;
+    color: #521111;
+}
+.registro-form input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #d1d5db;
+    border-radius: 14px;
+    background: #f9fafb;
+    color: #521111;
+    font-size: 0.98rem;
+}
+.registro-form input:focus {
+    outline: none;
+    border-color: #e30613;
+    box-shadow: 0 0 0 4px rgba(227, 6, 19, 0.1);
+}
+.registro-form button {
+    padding: 14px 18px;
+    border: none;
+    border-radius: 14px;
+    background: var(--secondary-color)  ;
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+    width: 50%;
+}
+footer {
+    background-color: var(--secondary-color);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
